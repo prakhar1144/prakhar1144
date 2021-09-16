@@ -6,8 +6,8 @@ Technologies :
 - Celery, MySQL, Bootstrap
 
 Profiles :
-- [LinkedIn]()
-- [StackOverflow]()
+- [LinkedIn](https://www.linkedin.com/in/prakhar1144/)
+- [StackOverflow](https://stackoverflow.com/users/14264497/prakhar)
 - [Portfolio](https://prakhar.github.io)
 
 ![hits](https://komarev.com/ghpvc/?username=prakhar1144&color=green)
