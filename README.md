@@ -2,8 +2,9 @@
 Prakhar Pratyush, undergraduate at NIT Hamirpur.
 
 Technologies : 
-- Python, Django, Django REST Framework, Javascript, C++
-- Celery, MySQL, Bootstrap, Git, GitHub
+- Python, Javascript, C++
+- Django, Django REST Framework, React
+- Celery, MySQL, Bootstrap, Material UI, Git, GitHub
 - PythonAnywhere, Heroku
 
 Profiles :
