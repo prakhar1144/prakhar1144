@@ -17,5 +17,7 @@ Technologies :
 
 Profiles :
 - [LinkedIn](https://www.linkedin.com/in/prakhar1144/)
+- [Leetcode](https://leetcode.com/prakhar1144/)
+- [GeeksForGeeks](https://auth.geeksforgeeks.org/user/prakharpratyush/practice/)
 - [StackOverflow](https://stackoverflow.com/users/14264497/prakhar)
 - [Portfolio](https://prakhar1144.github.io)
