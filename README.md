@@ -6,7 +6,7 @@ Web Dev | Open Source | Blockchain
 
 * 🌍  I'm based in India
 * ✉️  You can contact me at [prakhar1144@gmail.com](mailto:prakhar1144@gmail.com)
-* 🚀  I'm currently doing open source contribution @ [Zulip](http://zulip.com)
+* 🚀  I'm currently doing open source contribution @ [Zulip](https://github.com/zulip/zulip/commits?author=prakhar841301@gmail.com)
 * 🧠  I'm also working on honing my problem-solving abilities.
 * 🤝  I'm up for hackathons and cool projects.
 
